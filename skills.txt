@@ -1,0 +1,5 @@
+channels-setup
+daily-report
+elite-longterm-memory
+md-to-pdf
+self-improving-agent

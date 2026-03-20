@@ -1,0 +1,26 @@
+# OpenClaw Backup - Sensitive Files
+
+# Logs
+logs/
+*.log
+
+# Tokens and secrets (这些文件包含敏感信息，需要手动配置)
+openclaw.json
+openclaw.json.bak*
+
+# Delivery queue (可能包含消息内容)
+delivery-queue/
+
+# Identity files
+identity/
+
+# Plugin configs with tokens
+extensions/*/config.json
+
+# Node modules in skills
+skills/**/node_modules/
+skills/**/.git/
+
+# Large files
+*.zip
+*.tar.gz

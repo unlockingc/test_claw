@@ -1,0 +1,7 @@
+dingtalk-connector
+feishu
+kimi-claw
+kimi-search
+wecom-openclaw-plugin
+weibo
+yuque-openclaw
